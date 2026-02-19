@@ -1,0 +1,41 @@
+# 基础外观设置
+anchor=bottom-right
+font=0xProtoNerdFont 14
+width=350
+padding=10
+border-size=2
+border-radius=5
+
+# 颜色主题
+background-color=#1e1e2e
+text-color=#cdd6f4
+border-color=#89b4fa
+
+# 位置和间距
+margin=0,20,20
+
+# 行为控制
+default-timeout=10000
+group-by=summary
+icons=1
+
+# 进度条
+# progress-color=over
+
+# 分组通知格式
+[grouped]
+format=<b>%s</b>\n%b
+
+# 不同紧急度样式
+[urgency=low]
+background-color=#313244
+border-color=#45475a
+
+[urgency=normal]
+background-color=#1e1e2e
+border-color=#89b4fa
+
+[urgency=critical]
+background-color=#f38ba8
+border-color=#f38ba8
+text-color=#11111b
